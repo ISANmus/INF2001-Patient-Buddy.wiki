@@ -1,8 +1,9 @@
 # Members and Roles
-Team Lead - 
-Tech Lead (Architect) -
-UI/UX Designer -
-Full Stack Developer - 
-Back-end Developer - 
-Front-end Developer -
-QA Engineer - 
+
+1. Team Lead - 
+2. Tech Lead (Architect) -
+3. UI/UX Designer -
+4. Full Stack Developer - 
+5. Back-end Developer - 
+6. Front-end Developer -
+7. QA Engineer - 
