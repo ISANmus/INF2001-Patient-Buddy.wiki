@@ -1,4 +1,4 @@
-**Project Introduction**
+# **Project Introduction**
 
 Parkinson's disease, the second most common neurodegenerative condition worldwide, significantly impacts patients' mobility. To assess and monitor mobility, clinicians use tests like the Timed Up and Go (TUG) and the Five-times Sit to Stand. However, these assessments currently require manual timing, which can be cumbersome and prone to error.
 
