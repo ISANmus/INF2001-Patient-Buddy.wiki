@@ -2,7 +2,7 @@
 
 1. *Team Lead - Mustaq
 2. Tech Lead (Architect) -
-3. UI/UX Designer - 
+3. UI/UX Designer - Khai
 4. *Full Stack Developer - Jonderic
 5. Back-end Developer - Dani
 6. Front-end Developer - Khai
